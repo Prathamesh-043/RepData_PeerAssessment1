@@ -1,0 +1,7 @@
+"0","# Remove missing values"
+"0","data_noNA <- data[!is.na(data$steps), ]"
+"0",""
+"0","# Calculate total steps per day"
+"0","total_steps_per_day <- aggregate(steps ~ date, data_noNA, sum)"
+"0",""
+"0","head(total_steps_per_day)"

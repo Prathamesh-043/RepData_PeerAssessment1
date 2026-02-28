@@ -1,0 +1,7 @@
+"0","# Total number of missing values"
+"0","total_missing <- sum(is.na(data$steps))"
+"0","total_missing"
+"1","[1]"
+"1"," 2304"
+"1","
+"

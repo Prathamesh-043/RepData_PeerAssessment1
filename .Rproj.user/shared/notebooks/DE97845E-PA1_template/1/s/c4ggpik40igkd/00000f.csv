@@ -1,0 +1,2 @@
+"0","max_interval <- avg_steps_interval[which.max(avg_steps_interval$steps), ]"
+"0","max_interval"

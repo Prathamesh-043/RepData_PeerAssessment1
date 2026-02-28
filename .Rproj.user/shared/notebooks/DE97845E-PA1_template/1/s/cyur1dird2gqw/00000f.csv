@@ -1,0 +1,5 @@
+"0","avg_by_daytype <- aggregate(steps ~ interval + day_type,"
+"0","                            data_filled,"
+"0","                            mean)"
+"0",""
+"0","head(avg_by_daytype)"

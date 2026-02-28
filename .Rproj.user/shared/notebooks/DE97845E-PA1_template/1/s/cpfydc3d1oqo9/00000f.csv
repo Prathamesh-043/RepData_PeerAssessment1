@@ -1,0 +1,5 @@
+"0","hist(total_steps_filled$steps,"
+"0","     main=""Total Steps Per Day (After Imputation)"","
+"0","     xlab=""Total Steps Per Day"","
+"0","     col=""lightgreen"","
+"0","     breaks=10)"

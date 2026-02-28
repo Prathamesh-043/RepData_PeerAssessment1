@@ -1,0 +1,8 @@
+"0","library(lattice)"
+"0",""
+"0","xyplot(steps ~ interval | day_type,"
+"0","       data = avg_by_daytype,"
+"0","       type = ""l"","
+"0","       layout = c(1, 2),"
+"0","       xlab = ""5-Minute Interval"","
+"0","       ylab = ""Average Number of Steps"")"

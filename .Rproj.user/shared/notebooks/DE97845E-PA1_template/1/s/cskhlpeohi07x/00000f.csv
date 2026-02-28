@@ -1,0 +1,4 @@
+"0","# Total steps per day after filling missing values"
+"0","total_steps_filled <- aggregate(steps ~ date, data_filled, sum)"
+"0",""
+"0","head(total_steps_filled)"

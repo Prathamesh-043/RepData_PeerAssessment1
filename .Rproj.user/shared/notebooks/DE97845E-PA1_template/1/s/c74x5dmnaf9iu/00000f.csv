@@ -1,0 +1,6 @@
+"0","plot(avg_steps_interval$interval,"
+"0","     avg_steps_interval$steps,"
+"0","     type=""l"","
+"0","     xlab=""5-Minute Interval"","
+"0","     ylab=""Average Number of Steps"","
+"0","     main=""Average Daily Activity Pattern"")"

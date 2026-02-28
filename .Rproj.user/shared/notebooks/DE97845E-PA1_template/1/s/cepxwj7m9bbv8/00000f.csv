@@ -1,0 +1,4 @@
+"0","# Average steps per 5-minute interval"
+"0","avg_steps_interval <- aggregate(steps ~ interval, data_noNA, mean)"
+"0",""
+"0","head(avg_steps_interval)"
