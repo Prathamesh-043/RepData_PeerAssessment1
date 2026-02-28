@@ -1,0 +1,24 @@
+{
+    "id": "3F03C367",
+    "path": "~/Git-Rstudio/repdata_data_activity (1)/PA1_template.Rmd",
+    "project_path": "PA1_template.Rmd",
+    "type": "r_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1772298685782.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1772297670,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1772297670,
+    "read_only": false,
+    "read_only_alternatives": []
+}
